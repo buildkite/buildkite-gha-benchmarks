@@ -22,7 +22,7 @@ steps:
           dir: ".buildkite/mise-go"
       - github-actions#v0.14.0:
           workflow: .github/workflows/kafka.yml
-          version: "0.119.0"
+          version: "0.123.0"
           runners:
             - runs-on: ubuntu-24.04
               queue: hosted-m
@@ -40,7 +40,7 @@ steps:
           dir: ".buildkite/mise-go"
       - github-actions#v0.14.0:
           workflow: .github/workflows/grpc.yml
-          version: "0.119.0"
+          version: "0.123.0"
           runners:
             - runs-on: ubuntu-24.04
               queue: hosted-m

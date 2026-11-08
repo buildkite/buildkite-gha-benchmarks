@@ -54,7 +54,7 @@ grep -Fq 'github-actions#v0.14.0:' .buildkite/pipeline.yml || {
   exit 1
 }
 
-grep -Fq 'version: "0.119.0"' .buildkite/pipeline.yml || {
+grep -Fq 'version: "0.123.0"' .buildkite/pipeline.yml || {
   echo 'buildkite-gha runtime release is not pinned' >&2
   exit 1
 }
